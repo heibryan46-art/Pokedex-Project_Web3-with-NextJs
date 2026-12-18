@@ -1,5 +1,7 @@
-import { useState } from "react";
-import "./App.css";
+'use client'
+
+import { useState } from 'react'
+import './App.css'
 
 function App() {
   const [query, setQuery] = useState("");
